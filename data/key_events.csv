@@ -1,0 +1,13 @@
+event,value,notes
+coincidence_2026_tropical_year_percent,11.09549502,"tropical year from the March 2026 equinox to the March 2027 equinox; 40.5247 days"
+coincidence_2026_calendar_year_percent,11.10978672,"1 Jan to 31 Dec 2026, for reference only"
+first_peak_astronomical_year,-3,"4 BCE, 82.879319%; the maximum is very flat (an independent check gives 11 BCE, 82.875%)"
+second_peak_astronomical_year,25446,"80.149859%"
+distance_between_peaks_years,25449,
+last_coincidence_any_sign,2852,"Leo, 21 Aug 2852, about 12 minutes"
+years_without_any_coincidence,19754,"2853 to 22606 inclusive"
+first_return,22607,"Virgo"
+cetus_first_entry_year,5365,"8.016 seconds that year; model-conditioned"
+orion_first_entry_year,6421,"4 min 0.009 s that year; model-conditioned"
+ophiuchus_2026_entry_utc,2026-11-30T05:37:18Z,
+ophiuchus_2026_exit_utc,2026-12-18T13:03:36Z,"18 d 7 h 26 min 18 s"

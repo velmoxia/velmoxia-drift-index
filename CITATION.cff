@@ -7,6 +7,14 @@ authors:
     given-names: "Bernardo"
     affiliation: "Velmoxia"
 version: "1.0"
+doi: "10.5281/zenodo.25399171"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25399171"
+    description: "All versions"
+  - type: doi
+    value: "10.5281/zenodo.25399172"
+    description: "Version 1.0"
 date-released: 2026-12-18
 license: CC-BY-4.0
 repository-code: "https://github.com/velmoxia/velmoxia-drift-index"

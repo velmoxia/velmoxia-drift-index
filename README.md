@@ -1,5 +1,7 @@
 # Velmoxia Drift Index
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25399172.svg)](https://doi.org/10.5281/zenodo.25399172)
+
 *Your sign says so. The sky says no.*
 
 **How often does your zodiac sign actually match the constellation the Sun is in?**
@@ -93,4 +95,9 @@ A father who learned science with AI. The computations were done with the help o
 
 ## How to cite
 
-See `CITATION.cff`. A DOI will be added here with the first release.
+Ramos Coelho, B. (2026). *Velmoxia Drift Index: how often the zodiac signs match their constellations, 3001 BCE to 30,000 CE* (v1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25399172
+
+- DOI of this version (v1.0): [10.5281/zenodo.25399172](https://doi.org/10.5281/zenodo.25399172)
+- DOI of all versions (always the latest): [10.5281/zenodo.25399171](https://doi.org/10.5281/zenodo.25399171)
+
+See also `CITATION.cff`.

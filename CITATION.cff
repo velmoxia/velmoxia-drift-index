@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Velmoxia Drift Index: how often the zodiac signs match their constellations, 3001 BCE to 30,000 CE"
+authors:
+  - family-names: "Ramos Coelho"
+    given-names: "Bernardo"
+    affiliation: "Velmoxia"
+version: "1.0"
+date-released: 2026-12-18
+license: CC-BY-4.0
+repository-code: "https://github.com/velmoxia/velmoxia-drift-index"
+url: "https://velmoxia.com/signos/"
+abstract: "Share of each tropical year in which the Sun is in a zodiac sign and, at the same time, in the IAU constellation of the same name, from 3001 BCE to 30,000 CE, with the days per year in Ophiuchus, Cetus and Orion."
+keywords:
+  - precession
+  - zodiac
+  - constellations
+  - IAU boundaries
+  - Ophiuchus
